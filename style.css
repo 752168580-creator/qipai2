@@ -1,0 +1,36 @@
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent;user-select:none}
+html,body{width:100%;height:100%;overflow:hidden;background:#0d2b22;font-family:sans-serif;color:#fff}
+#stage{position:absolute;left:50%;top:50%;width:960px;height:440px;background:radial-gradient(circle at 50% 40%,#1f6b4f,#10402f)}
+.abs{position:absolute}
+button{font-size:17px;border:0;border-radius:8px;padding:8px 16px;background:#f2b33d;color:#3a2200;font-weight:bold}
+button.alt{background:#e8eef0;color:#22303c}
+button:disabled{opacity:.4}
+.top{position:absolute;left:8px;top:8px;display:flex;gap:8px;align-items:center;z-index:20;font-size:14px}
+.top button{font-size:14px;padding:6px 12px}
+.menu h1{position:absolute;top:38px;width:100%;text-align:center;font-size:36px;letter-spacing:6px}
+.tiles{position:absolute;top:122px;width:100%;display:flex;justify-content:center;gap:18px}
+.tile{width:160px;height:170px;border-radius:16px;background:#fff;color:#22303c;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px}
+.tile b{font-size:52px;color:#c0362c}.tile span{font-size:21px;font-weight:bold}.tile small{color:#667}
+.levels{position:absolute;top:330px;width:100%;display:flex;justify-content:center;gap:12px;align-items:center}
+.levels button{width:96px;background:#e8eef0}.levels button.on{background:#f2b33d}
+.msg{position:absolute;left:250px;width:460px;text-align:center;font-size:16px;z-index:8;pointer-events:none;text-shadow:0 1px 3px #000}
+.bar{position:absolute;left:0;width:960px;display:flex;justify-content:center;gap:14px;z-index:15}
+.card{position:absolute;width:48px;height:68px;border-radius:6px;background:#fff;border:1px solid #8a8f96;color:#111;font-size:18px;font-weight:bold;line-height:1.05;padding:3px 0 0 4px;box-shadow:-1px 1px 3px #0006}
+.card i{display:block;font-style:normal;font-size:17px}
+.card.red{color:#c8231c}.card.sel{margin-top:-16px}.card.trump{background:#fff6d5}
+.card.joker{font-size:13px;line-height:1.1;padding-left:5px}
+.card.back{background:repeating-linear-gradient(45deg,#2d5f9a 0 5px,#3b74b5 5px 10px)}
+.who{position:absolute;text-align:center;font-size:14px;background:#0005;border-radius:10px;padding:6px 10px;min-width:104px}
+.who.turn{outline:3px solid #f2b33d}
+.over{position:absolute;inset:0;background:#000a;z-index:30;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;font-size:19px;text-align:center;line-height:1.6}
+.over h2{font-size:34px;color:#ffd36b}.over div.row{display:flex;gap:16px}
+.mj{position:absolute;width:40px;height:54px;border-radius:5px;background:#fffdf4;border-bottom:5px solid #2f8f5b;border-right:1px solid #999;color:#111;display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:bold;font-size:20px;line-height:1}
+.mj small{font-size:14px;margin-top:3px}.mj.sel{margin-top:-14px}.mj.back{background:#2f8f5b}
+.mj.sm{width:27px;height:36px;font-size:14px;border-bottom-width:3px}.mj.sm small{font-size:10px;margin-top:1px}
+.mj.hot{outline:3px solid #f2b33d}
+canvas{position:absolute}
+button,.tile,.card,.mj,canvas{touch-action:manipulation;cursor:pointer}
+html{-webkit-text-size-adjust:100%;-webkit-touch-callout:none}
+#safe{position:fixed;top:env(safe-area-inset-top);right:env(safe-area-inset-right);bottom:env(safe-area-inset-bottom);left:env(safe-area-inset-left);pointer-events:none}
+#rotate{display:none;position:fixed;inset:0;z-index:99;background:#0d2b22;flex-direction:column;align-items:center;justify-content:center;font-size:22px;line-height:2;text-align:center}
+@media (orientation:portrait){#rotate{display:flex}}
